@@ -1,0 +1,17 @@
+[project]
+name = "infer-a-thon-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "python-dotenv>=1.2.4",
+    "sie-sdk",
+]
+
+[tool.uv.sources]
+sie-sdk = { git = "https://github.com/superlinked/sie.git", subdirectory = "packages/sie_sdk" }
+
+[[tool.uv.index]]
+url = "https://packagefeedproxy.microsoft.io/pypi/simple/"
+default = true
