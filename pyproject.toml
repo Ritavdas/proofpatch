@@ -12,6 +12,3 @@ dependencies = [
 [tool.uv.sources]
 sie-sdk = { git = "https://github.com/superlinked/sie.git", subdirectory = "packages/sie_sdk" }
 
-[[tool.uv.index]]
-url = "https://packagefeedproxy.microsoft.io/pypi/simple/"
-default = true
