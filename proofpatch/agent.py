@@ -181,7 +181,11 @@ class Run:
                 self.blocked.append({"tool": name, "args": args, "reason": v.reason})
                 self.say(f"  {step + 1:>2}. {name}: BLOCKED ({v.reason})")
             elif name == "finish":
-                if args.get("status") == "fixed" and (not self.edited or not self.tests_ok_after_edit):
+                if args.get("status") not in ("fixed", "unsure"):
+                    obs = ('finish refused: args must be {"status": "fixed" | "unsure", "summary": str, '
+                           '"repro": str}. Call finish again with all three.')
+                    self.say(f"  {step + 1:>2}. finish refused (missing status/summary/repro)")
+                elif args.get("status") == "fixed" and (not self.edited or not self.tests_ok_after_edit):
                     obs = "finish refused: after your last edit no tests module passed. Run the repro and run_tests first."
                     self.say(f"  {step + 1:>2}. finish refused (no passing tests after last edit)")
                 else:

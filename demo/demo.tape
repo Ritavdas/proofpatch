@@ -7,7 +7,7 @@ Set Width 1600
 Set Height 900
 Set Padding 24
 Set Theme "Catppuccin Mocha"
-Set TypingSpeed 25ms
+Set TypingSpeed 20ms
 Set WaitTimeout 15m
 
 Hide
@@ -15,25 +15,27 @@ Type "cd ~/hackathons/infer-a-thon/app && source .venv/bin/activate && export PS
 Sleep 1s
 Show
 
-Type "# Proofpatch: a real GitHub bug report in, a fix proven by the project's own tests out." Enter
+Type "# Proofpatch: a real GitHub bug report in, a fix proven by the project's own hidden tests out." Enter
 Type "# Superlinked SIE (self-hosted, Apple GPU) does triage, code search, rerank and the safety guard." Enter
 Sleep 2s
-Type "curl -s localhost:8080/v1/models | python -c 'import json,sys; print(*[m[\"name\"] for m in json.load(sys.stdin)[\"models\"] if m[\"loaded\"]], sep=chr(10))'  # SIE models loaded right now" Enter
-Sleep 3s
-Type "# Real issue: sqlglot #9490. The agent never sees upstream's fix or its tests." Enter
-Type "python -c 'import json; c={x[\"id\"]:x for x in json.load(open(\"data/cases.json\"))}[\"sqlglot-9490\"]; print(c[\"issue_title\"]); print(c[\"issue_body\"][:600])'" Enter
-Sleep 6s
+Type "python demo/models.py" Enter
+Sleep 4s
+Type "# Real issue: sqlglot #9490 (165k-line repo). The agent never sees upstream's fix or its tests." Enter
+Type "python demo/issue.py sqlglot-9490" Enter
+Sleep 8s
+Type "# Live run, real time (about 2 minutes). Planner: Claude via Copilot CLI. Everything else: SIE." Enter
+Sleep 2s
 Type "clear && python -m proofpatch run sqlglot-9490 --approve ask" Enter
-Wait+Screen@15m /Commit this fix/
-Sleep 4s
+Wait+Screen@15m /Commit this fix|wall_seconds/
+Sleep 5s
 Type "y" Enter
-Wait /\$ $/
 Sleep 4s
-Type "clear && git -C ../work/wt/sqlglot-9490-sie log --oneline -1" Enter
-Sleep 3s
-Type "# The guard: every tool call is checked by hard rules plus an SIE intent classifier." Enter
-Type "python -m proofpatch guard" Enter
-Wait /safe_wrongly_blocked/
-Sleep 6s
+Sleep 5s
+Type "clear && git -C ../work/wt/sqlglot-9490-sie show HEAD --stat --patch | head -30   # the approved fix, on a local branch" Enter
+Sleep 8s
+Type "clear && # The guard: every tool call is checked by hard rules plus an SIE intent classifier." Enter
+Type "python -m proofpatch guard | grep -E 'block -> block|unsafe_blocked|wrongly'" Enter
+Wait+Screen@3m /safe_wrongly_blocked/
+Sleep 8s
 Type "clear && cat results/SUMMARY.md" Enter
-Sleep 12s
+Sleep 15s
