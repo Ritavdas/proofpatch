@@ -1,0 +1,43 @@
+{
+ "case": "sqlglot-9380",
+ "issue": 9380,
+ "mode": "sie",
+ "status": "gave_up",
+ "summary": "step limit reached",
+ "oracle_passed": true,
+ "oracle": {
+  "passed": true,
+  "modules": {
+   "tests/dialects/test_clickhouse.py": {
+    "passed": true,
+    "ran": 43,
+    "required": 43,
+    "broken": []
+   }
+  }
+ },
+ "repro_output": "no repro",
+ "committed_branch": null,
+ "blocked": [],
+ "steps": 25,
+ "llm_calls": 24,
+ "llm_prompt_chars": 555624,
+ "llm_output_tokens": 18188,
+ "llm_seconds": 483.4,
+ "sie_calls": {
+  "extract.entities": 2,
+  "extract.classify": 10,
+  "encode.dense": 2,
+  "encode.sparse": 2,
+  "score.rerank": 2
+ },
+ "sie_seconds": {
+  "extract.entities": 0.52,
+  "extract.classify": 3.286,
+  "encode.dense": 0.781,
+  "encode.sparse": 0.203,
+  "score.rerank": 30.153
+ },
+ "wall_seconds": 503.6,
+ "patch_lines": 13
+}

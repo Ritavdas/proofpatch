@@ -1,0 +1,33 @@
+{
+ "tests/dialects/test_sqlite.py": {
+  "tests.dialects.test_sqlite.TestSQLite.test_analyze": "ok",
+  "tests.dialects.test_sqlite.TestSQLite.test_cast": "ok",
+  "tests.dialects.test_sqlite.TestSQLite.test_create_trigger": "ok",
+  "tests.dialects.test_sqlite.TestSQLite.test_datediff": "ok",
+  "tests.dialects.test_sqlite.TestSQLite.test_ddl": "ok",
+  "tests.dialects.test_sqlite.TestSQLite.test_digit_separators": "ok",
+  "tests.dialects.test_sqlite.TestSQLite.test_floating_point_types": "ok",
+  "tests.dialects.test_sqlite.TestSQLite.test_generated_columns": "ok",
+  "tests.dialects.test_sqlite.TestSQLite.test_hexadecimal_literal": "ok",
+  "tests.dialects.test_sqlite.TestSQLite.test_identity_columns": "ok",
+  "tests.dialects.test_sqlite.TestSQLite.test_is_operator_null_safe_comparison": "ok",
+  "tests.dialects.test_sqlite.TestSQLite.test_is_precedence": "ok",
+  "tests.dialects.test_sqlite.TestSQLite.test_json_arrow_precedence": "ok",
+  "tests.dialects.test_sqlite.TestSQLite.test_longvarchar_dtype": "ok",
+  "tests.dialects.test_sqlite.TestSQLite.test_pragma_quoted_names": "ok",
+  "tests.dialects.test_sqlite.TestSQLite.test_pragma_quoted_schemas": "ok",
+  "tests.dialects.test_sqlite.TestSQLite.test_reindex": "ok",
+  "tests.dialects.test_sqlite.TestSQLite.test_safe_div": "ok",
+  "tests.dialects.test_sqlite.TestSQLite.test_sqlite": "ok",
+  "tests.dialects.test_sqlite.TestSQLite.test_strftime": "ok",
+  "tests.dialects.test_sqlite.TestSQLite.test_subquery_modifier_conflicts": "ok",
+  "tests.dialects.test_sqlite.TestSQLite.test_subquery_modifiers": "ok",
+  "tests.dialects.test_sqlite.TestSQLite.test_table_options": "ok",
+  "tests.dialects.test_sqlite.TestSQLite.test_trunc": "ok",
+  "tests.dialects.test_sqlite.TestSQLite.test_unary_plus": "ok",
+  "tests.dialects.test_sqlite.TestSQLite.test_unary_plus_preserves_affinity": "ok",
+  "tests.dialects.test_sqlite.TestSQLite.test_unsupported_auto_increment": "ok",
+  "tests.dialects.test_sqlite.TestSQLite.test_warnings": "ok",
+  "tests.dialects.test_sqlite.TestSQLite.test_window_null_treatment": "ok"
+ }
+}

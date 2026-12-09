@@ -1,0 +1,43 @@
+{
+ "case": "sqlglot-9113",
+ "issue": 9113,
+ "mode": "sie",
+ "status": "fixed",
+ "summary": "SQLite has no JSON type, so CAST(x AS JSON) was being emitted verbatim and evaluated with NUMERIC affinity, silently returning NULL/0 instead of the JSON text. Fixed SQLiteGenerator.cast_sql in sqlglot/generators/sqlite.py to translate JSON/JSONB casts into the json(x) function call, mirroring the existing DATE/DATETIME/TIME handling. This preserves validation while making the value usable with SQLite's JSON1 functions like ->>.",
+ "oracle_passed": true,
+ "oracle": {
+  "passed": true,
+  "modules": {
+   "tests/dialects/test_sqlite.py": {
+    "passed": true,
+    "ran": 29,
+    "required": 29,
+    "broken": []
+   }
+  }
+ },
+ "repro_output": "SELECT JSON('{\"a\": 1}') ->> '$.a'\n[(1,)]\nUnable to set __version__, run `pip install -e .` or `python setup.py develop` first.",
+ "committed_branch": null,
+ "blocked": [],
+ "steps": 6,
+ "llm_calls": 6,
+ "llm_prompt_chars": 82981,
+ "llm_output_tokens": 1571,
+ "llm_seconds": 88.3,
+ "sie_calls": {
+  "extract.entities": 5,
+  "extract.classify": 23,
+  "encode.dense": 27,
+  "encode.sparse": 17,
+  "score.rerank": 5
+ },
+ "sie_seconds": {
+  "extract.entities": 4.109,
+  "extract.classify": 6.207,
+  "encode.dense": 269.561,
+  "encode.sparse": 70.038,
+  "score.rerank": 61.406
+ },
+ "wall_seconds": 190.9,
+ "patch_lines": 13
+}

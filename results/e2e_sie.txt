@@ -1,0 +1,113 @@
+[sqlglot-9490/sie] [sqlglot-9490] `Literal.number` silently truncates negative Decimals to 28 digits of precision  (mode=sie)
+[sqlglot-9490/sie] SIE triage: kind=wrong sql generated for the target dialect, dialects=['duckdb'], entities=['Literal.number', 'duckdb', 'Literal.number', 'decimal', 'Decimal', 'Decimal', 'Decimal', 'decimal']
+[sqlglot-9490/sie] SIE locator top hits: sqlglot/generators/bigquery.py::_widen_decimal (0.94), sqlglot/generators/duckdb.py::DuckDBGenerator.BITMAP_CONSTRUCT_AGG_TEMPLATE (0.94), sqlglot/dialects/starrocks.py::StarRocks.INT_LITERAL_TYPES (0.93)
+[sqlglot-9490/sie] 1. grep {"pattern": "def number", "path": "sqlglot/expressions/core.py"}
+[sqlglot-9490/sie] 2. read_file {"path": "sqlglot/expressions/core.py", "start": 1770, "end": 1815}
+[sqlglot-9490/sie] 3. run_python {"code": "from decimal import Decimal\nfrom sqlglot.expressions import Literal\n\npos_decimal = Decimal('1.123
+[sqlglot-9490/sie] 4. edit_file {"path": "sqlglot/expressions/core.py", "old": "            to_py = lit.to_py()\n            if not isinstance
+[sqlglot-9490/sie] 5. run_python {"code": "from decimal import Decimal\nfrom sqlglot.expressions import Literal\n\npos_decimal = Decimal('1.123
+[sqlglot-9490/sie] 6. run_tests {"module": "tests.test_expressions"}
+[sqlglot-9490/sie] 7. run_tests {"module": "tests.dialects.test_duckdb"}
+[sqlglot-9490/sie] 8. finish: fixed: Fixed Literal.number truncating negative Decimal values to 28 digits of precision. The bug was caused by calling Python's built-in abs() on a Decimal, which use
+[sqlglot-9490/sie] proof: upstream's hidden regression tests PASS (tests/test_expressions.py: ran 80)
+[sqlglot-9490/sie] approval: declined by approval not given (--approve never)
+[sqlglot-9380/sie] [sqlglot-9380] ClickHouse: CREATE VIEW ... DEFINER = <user> SQL SECURITY ... fails to parse (TypeError for DEFINER = default)  (mode=sie)
+[sqlglot-9380/sie] SIE triage: kind=sql fails to parse or is parsed wrong, dialects=['clickhouse', 'mysql'], entities=[]
+[sqlglot-9380/sie] SIE locator top hits: sqlglot/dialects/clickhouse.py::ClickHouse.Tokenizer.KEYWORDS (0.93), sqlglot/parser.py::Parser._warn_unsupported (0.92), sqlglot/parsers/clickhouse.py::ClickHouseParser._parse_definer (0.92)
+[sqlglot-9380/sie] 1. run_python {"code": "import sqlglot\n\nfor sql in [\n    \"CREATE VIEW db.v (`a` Int32) DEFINER = default SQL SECURITY DE
+[sqlglot-9380/sie] 2. grep {"pattern": "DEFINER|SQL SECURITY|_parse_definer|_parse_property\\b", "path": "sqlglot/parser.py"}
+[sqlglot-9380/sie] 3. read_file {"path": "sqlglot/parser.py", "start": 3300, "end": 3360}
+[sqlglot-9380/sie] 4. grep {"pattern": "_parse_sql_security|def _parse_property\\b|class DefinerProperty|class SecurityProperty|definer_s
+[sqlglot-9380/sie] 5. read_file {"path": "sqlglot/parser.py", "start": 3163, "end": 3200}
+[sqlglot-9380/sie] 6. grep {"pattern": "def _parse_property\\b", "path": "sqlglot/parser.py"}
+[sqlglot-9380/sie] 7. grep {"pattern": "PROPERTY_PARSERS\\[", "path": "sqlglot/parser.py"}
+[sqlglot-9380/sie] 8. read_file {"path": "sqlglot/parser.py", "start": 3000, "end": 3060}
+[sqlglot-9380/sie] 9. grep {"pattern": "DefinerProperty|definer_sql", "path": "sqlglot"}
+[sqlglot-9380/sie] 10. read_file {"path": "sqlglot/parser.py", "start": 3321, "end": 3332}
+[sqlglot-9380/sie] 11. grep {"pattern": "DefinerProperty|definer_sql|def _parse_definer\\b", "path": "sqlglot/generators/clickhouse.py"}
+[sqlglot-9380/sie] 12. grep {"pattern": "ID_VAR_TOKENS\\s*[:=]", "path": "sqlglot/parser.py"}
+[sqlglot-9380/sie] 13. grep {"pattern": "TokenType.DEFAULT", "path": "sqlglot/parser.py"}
+[sqlglot-9380/sie] 14. read_file {"path": "sqlglot/parser.py", "start": 7790, "end": 7830}
+[sqlglot-9380/sie] 15. read_file {"path": "sqlglot/parser.py", "start": 3014, "end": 3060}
+[sqlglot-9380/sie] 16. grep {"pattern": "def definerproperty_sql|DefinerProperty", "path": "sqlglot/generator.py"}
+[sqlglot-9380/sie] 17. read_file {"path": "sqlglot/expressions/properties.py", "start": 120, "end": 160}
+[sqlglot-9380/sie] 18. grep {"pattern": "def property_sql|def naked_property|\"DEFINER\"", "path": "sqlglot/generator.py"}
+[sqlglot-9380/sie] 19. read_file {"path": "sqlglot/generator.py", "start": 2275, "end": 2330}
+[sqlglot-9380/sie] 20. edit_file {"path": "sqlglot/parsers/clickhouse.py", "old": "    def _parse_definer(self) -> exp.DefinerProperty | None:\
+[sqlglot-9380/sie] 21. run_python {"code": "import sqlglot\n\nfor sql in [\n    \"CREATE VIEW db.v (`a` Int32) DEFINER = default SQL SECURITY DE
+[sqlglot-9380/sie] 22. run_python {"code": "import sqlglot\nsql = \"CREATE VIEW db.v (`a` Int32) DEFINER = default SQL SECURITY DEFINER AS SELEC
+[sqlglot-9380/sie] 23. run_tests {"module": "tests.dialects.test_clickhouse"}
+[sqlglot-9380/sie] 24. edit_file {"path": "sqlglot/parsers/clickhouse.py", "old": "    def _parse_definer(self) -> exp.DefinerProperty | None:\
+[sqlglot-9380/sie] proof: upstream's hidden regression tests PASS (tests/dialects/test_clickhouse.py: ran 43)
+[sqlglot-9351/sie] [sqlglot-9351] Doris: NULLS FIRST / NULLS LAST rewritten as a CASE emulation though Doris supports them  (mode=sie)
+[sqlglot-9351/sie] index: embedding 147 new chunks of 4495 with SIE (ibm-granite/granite-embedding-english-r2 + ibm-granite/granite-embedding-30m-sparse)
+[sqlglot-9351/sie] 147/147
+[sqlglot-9351/sie] SIE triage: kind=python api or expression builder bug, dialects=['doris', 'mysql'], entities=['Doris', 'NULLS FIRST', 'NULLS LAST', 'Doris', 'Doris', 'NULLS FIRST', 'NULLS LAST', 'ORDER BY']
+[sqlglot-9351/sie] SIE locator top hits: sqlglot/generators/doris.py::DorisGenerator.RESERVED_KEYWORDS[452] (0.93), sqlglot/generators/doris.py::DorisGenerator.RESERVED_KEYWORDS[312] (0.93), sqlglot/generators/doris.py::DorisGenerator.TRANSFORMS (0.93)
+[sqlglot-9351/sie] 1. grep {"pattern": "NULL_ORDERING_SUPPORTED"}
+[sqlglot-9351/sie] 2. read_file {"path": "sqlglot/generators/doris.py", "start": 1, "end": 60}
+[sqlglot-9351/sie] 3. edit_file {"path": "sqlglot/generators/doris.py", "old": "    LAST_DAY_SUPPORTS_DATE_PART = False\n    SUPPORTS_ALTER_CO
+[sqlglot-9351/sie] 4. run_python {"code": "import sqlglot\nprint(sqlglot.transpile(\"SELECT x FROM t ORDER BY x ASC NULLS LAST\", read=\"doris\
+[sqlglot-9351/sie] 5. run_tests {"module": "tests.dialects.test_doris"}
+[sqlglot-9351/sie] 6. read_file {"path": "sqlglot/generator.py", "start": 3430, "end": 3500}
+[sqlglot-9351/sie] 7. grep {"pattern": "NULL_ORDERING", "path": "sqlglot/dialects/mysql.py"}
+[sqlglot-9351/sie] 8. grep {"pattern": "NULL_ORDERING", "path": "sqlglot/dialects"}
+[sqlglot-9351/sie] 9. grep {"pattern": "LAG\\(1", "path": "tests/dialects/test_doris.py"}
+[sqlglot-9351/sie] 10. read_file {"path": "sqlglot/generator.py", "start": 3488, "end": 3530}
+[sqlglot-9351/sie] 11. read_file {"path": "sqlglot/generator.py", "start": 3400, "end": 3435}
+[sqlglot-9351/sie] 12. read_file {"path": "tests/dialects/test_doris.py", "start": 40, "end": 80}
+[sqlglot-9351/sie] 13. grep {"pattern": "nulls_first", "path": "sqlglot/generator.py"}
+[sqlglot-9351/sie] 14. grep {"pattern": "nulls_first", "path": "sqlglot/parser.py"}
+[sqlglot-9351/sie] 15. read_file {"path": "sqlglot/parser.py", "start": 5995, "end": 6022}
+[sqlglot-9351/sie] 16. read_file {"path": "sqlglot/generator.py", "start": 3436, "end": 3490}
+[sqlglot-9351/sie] 17. read_file {"path": "sqlglot/generator.py", "start": 3490, "end": 3530}
+[sqlglot-9351/sie] 18. read_file {"path": "sqlglot/generator.py", "start": 3415, "end": 3440}
+[sqlglot-9351/sie] 19. grep {"pattern": "ordered_sql", "path": "sqlglot/generators/mysql.py"}
+[sqlglot-9351/sie] 20. run_tests {"module": "tests.dialects.test_doris"}
+[sqlglot-9351/sie] 21. read_file {"path": "sqlglot/generators/doris.py", "start": 1, "end": 14}
+[sqlglot-9351/sie] 22. edit_file {"path": "sqlglot/generators/doris.py", "old": "def _lag_lead_sql(self, expression: exp.Lag | exp.Lead) -> str
+[sqlglot-9351/sie] 23. edit_file {"path": "sqlglot/generators/doris.py", "old": "    NULL_ORDERING_SUPPORTED: bool | None = True\n\n    TYPE_MA
+[sqlglot-9351/sie] 24. run_tests {"module": "tests.dialects.test_doris"}
+[sqlglot-9351/sie] proof: upstream's hidden regression tests FAIL (tests/dialects/test_doris.py: ran 14)
+[sqlglot-9305/sie] [sqlglot-9305] DuckDB generator: WITHIN GROUP percentile with a CAST fraction produces unbalanced parentheses  (mode=sie)
+[sqlglot-9305/sie] index: embedding 226 new chunks of 4463 with SIE (ibm-granite/granite-embedding-english-r2 + ibm-granite/granite-embedding-30m-sparse)
+[sqlglot-9305/sie] 226/226
+[sqlglot-9305/sie] SIE triage: kind=sql fails to parse or is parsed wrong, dialects=['duckdb', 'postgres'], entities=['DuckDB', 'percentile', 'percentile', 'fraction', 'SQL', 'percentile_cont', 'QUANTILE_CONT', 'Parser Error']
+[sqlglot-9305/sie] SIE locator top hits: sqlglot/generators/duckdb.py::DuckDBGenerator.withingroup_sql (0.93), sqlglot/generators/duckdb.py::DuckDBGenerator.ZIPF_TEMPLATE (0.91), sqlglot/generators/duckdb.py::DuckDBGenerator.APPROXIMATE_SIMILARITY_TEMPLATE (0.91)
+[sqlglot-9305/sie] 1. run_python {"code": "import sqlglot\nsql = \"SELECT percentile_cont(cast(0.9 as float)) WITHIN GROUP (ORDER BY x ASC) AS
+[sqlglot-9305/sie] 2. edit_file {"path": "sqlglot/generators/duckdb.py", "old": "        this = self.sql(expression, \"this\").rstrip(\")\")\n
+[sqlglot-9305/sie] 3. run_python {"code": "import sqlglot\nsql = \"SELECT percentile_cont(cast(0.9 as float)) WITHIN GROUP (ORDER BY x ASC) AS
+[sqlglot-9305/sie] 4. run_tests {"module": "tests.dialects.test_duckdb"}
+[sqlglot-9305/sie] 6. finish: fixed: Fixed DuckDBGenerator.withingroup_sql to strip only a single trailing ')' from the 'this' SQL instead of using rstrip(')') which stripped all trailing parens, c
+[sqlglot-9305/sie] proof: upstream's hidden regression tests PASS (tests/dialects/test_duckdb.py: ran 77)
+[sqlglot-9305/sie] approval: declined by approval not given (--approve never)
+[sqlglot-9113/sie] [sqlglot-9113] SQLite: CAST(x AS JSON) is generated verbatim, which SQLite evaluates as a numeric cast  (mode=sie)
+[sqlglot-9113/sie] index: embedding 287 new chunks of 4378 with SIE (ibm-granite/granite-embedding-english-r2 + ibm-granite/granite-embedding-30m-sparse)
+[sqlglot-9113/sie] 256/287
+[sqlglot-9113/sie] 287/287
+[sqlglot-9113/sie] SIE triage: kind=wrong sql generated for the target dialect, dialects=['bigquery', 'duckdb', 'mysql', 'postgres', 'sqlite'], entities=['Postgres', 'sqlite3', 'sqlglot', 'SELECT', 'sqlglot', 'postgres', 'SELECT', 'sqlite3']
+[sqlglot-9113/sie] SIE locator top hits: sqlglot/generator.py::Generator.jsoncast_sql (0.85), sqlglot/generators/sqlite.py::SQLiteGenerator.cast_sql (0.84), sqlglot/parsers/postgres.py::PostgresParser.FUNCTIONS (0.84)
+[sqlglot-9113/sie] 1. run_python {"code": "import sqlglot\nsql = \"\"\"SELECT '{\"a\": 1}'::json ->> 'a'\"\"\"\nout = sqlglot.transpile(sql, re
+[sqlglot-9113/sie] 2. edit_file {"path": "sqlglot/generators/sqlite.py", "old": "    def cast_sql(self, expression: exp.Cast, safe_prefix: str
+[sqlglot-9113/sie] 3. run_python {"code": "import sqlglot\nsql = \"\"\"SELECT '{\"a\": 1}'::json ->> 'a'\"\"\"\nout = sqlglot.transpile(sql, re
+[sqlglot-9113/sie] 4. run_tests {"module": "tests.dialects.test_sqlite"}
+[sqlglot-9113/sie] 5. run_tests {"module": "tests.dialects.test_postgres"}
+[sqlglot-9113/sie] 6. finish: fixed: SQLite has no JSON type, so CAST(x AS JSON) was being emitted verbatim and evaluated with NUMERIC affinity, silently returning NULL/0 instead of the JSON text.
+[sqlglot-9113/sie] proof: upstream's hidden regression tests PASS (tests/dialects/test_sqlite.py: ran 29)
+[sqlglot-9113/sie] approval: declined by approval not given (--approve never)
+[sqlglot-9102/sie] [sqlglot-9102] TSQL: CAST(x AS BOOLEAN) in a predicate generates invalid SQL on the first transpile pass  (mode=sie)
+[sqlglot-9102/sie] index: embedding 17 new chunks of 4374 with SIE (ibm-granite/granite-embedding-english-r2 + ibm-granite/granite-embedding-30m-sparse)
+[sqlglot-9102/sie] 17/17
+[sqlglot-9102/sie] SIE triage: kind=wrong sql generated for the target dialect, dialects=['tsql'], entities=['TSQL', 'sqlglot', 'sqlglot', 'CAST(y AS BOOLEAN)', 'tsql', 'tsql', 'CAST(y AS BIT)', 'sqlglot']
+[sqlglot-9102/sie] SIE locator top hits: sqlglot/generators/tsql.py::TSQLGenerator.is_sql (0.91), sqlglot/generators/tsql.py::TSQLGenerator.boolean_sql (0.91), sqlglot/generators/duckdb.py::_cast_to_boolean (0.91)
+[sqlglot-9102/sie] 1. grep {"pattern": "<> 0", "path": "sqlglot/dialects/tsql.py"}
+[sqlglot-9102/sie] 2. grep {"pattern": "<> 0"}
+[sqlglot-9102/sie] 3. grep {"pattern": "ensure_bools|<>|BIT_TYPES"}
+[sqlglot-9102/sie] 4. read_file {"path": "sqlglot/transforms.py", "start": 760, "end": 800}
+[sqlglot-9102/sie] 5. grep {"pattern": "ensure_bools|where_sql|having_sql", "path": "sqlglot/dialects/tsql.py"}
+[sqlglot-9102/sie] 6. grep {"pattern": "ensure_bools|where_sql|having_sql|TRANSFORMS", "path": "sqlglot/generators/tsql.py"}
+[sqlglot-9102/sie] 7. read_file {"path": "sqlglot/optimizer/canonicalize.py", "start": 1, "end": 90}
+[sqlglot-9102/sie] 8. grep {"pattern": "where_sql|having_sql|is_type\\(exp.DataType.Type.BOOLEAN\\)|BOOLEAN", "path": "sqlglot/dialects/t
+[sqlglot-9102/sie] 9. grep {"pattern": "neq|NEQ", "path": "sqlglot/dialects/tsql.py"}
+[sqlglot-9102/sie] 10. grep {"pattern": "neq(exp.Literal\\|neq(0)\\|\\.neq(", "path": "sqlglot"}
+[sqlglot-9102/sie] 11. grep {"pattern": "BIT", "path": "sqlglot/dialects/tsql.py"}

@@ -1,0 +1,19 @@
+{
+ "tests/dialects/test_doris.py": {
+  "tests.dialects.test_doris.TestDoris.test_analyze": "ok",
+  "tests.dialects.test_doris.TestDoris.test_array_filter": "ok",
+  "tests.dialects.test_doris.TestDoris.test_collect_set": "ok",
+  "tests.dialects.test_doris.TestDoris.test_date_add_sub": "ok",
+  "tests.dialects.test_doris.TestDoris.test_distributed": "ok",
+  "tests.dialects.test_doris.TestDoris.test_doris": "ok",
+  "tests.dialects.test_doris.TestDoris.test_identity": "ok",
+  "tests.dialects.test_doris.TestDoris.test_key": "ok",
+  "tests.dialects.test_doris.TestDoris.test_match": "ok",
+  "tests.dialects.test_doris.TestDoris.test_materialized_view_properties": "ok",
+  "tests.dialects.test_doris.TestDoris.test_partition": "ok",
+  "tests.dialects.test_doris.TestDoris.test_regex": "ok",
+  "tests.dialects.test_doris.TestDoris.test_rename_table": "ok",
+  "tests.dialects.test_doris.TestDoris.test_table_alias_conversion": "ok",
+  "tests.dialects.test_doris.TestDoris.test_time": "ok"
+ }
+}

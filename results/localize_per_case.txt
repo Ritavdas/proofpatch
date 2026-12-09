@@ -1,0 +1,100 @@
+sqlglot-9502 {'bm25': (3, 1), 'dense': (4, 1), 'hybrid': (3, 1), 'sie': (3, 2), 'sie+triage': (4, 1)}
+sqlglot-9486 {'bm25': (1, 1), 'dense': (1, 1), 'hybrid': (1, 1), 'sie': (1, 1), 'sie+triage': (1, 1)}
+sqlglot-9490 {'bm25': (None, 7), 'dense': (1, 1), 'hybrid': (2, 2), 'sie': (1, 1), 'sie+triage': (1, 1)}
+sqlglot-9480 {'bm25': (None, None), 'dense': (8, 1), 'hybrid': (None, 5), 'sie': (1, 1), 'sie+triage': (None, None)}
+sqlglot-9437 {'bm25': (None, 2), 'dense': (3, 2), 'hybrid': (8, 1), 'sie': (4, 4), 'sie+triage': (4, 4)}
+sqlglot-9438 {'bm25': (None, 1), 'dense': (1, 1), 'hybrid': (5, 1), 'sie': (5, 5), 'sie+triage': (1, 1)}
+sqlglot-9458 {'bm25': (1, 1), 'dense': (1, 1), 'hybrid': (7, 7), 'sie': (1, 1), 'sie+triage': (1, 1)}
+sqlglot-9441 {'bm25': (2, 2), 'dense': (1, 1), 'hybrid': (2, 2), 'sie': (5, 5), 'sie+triage': (4, 4)}
+sqlglot-9391 {'bm25': (None, None), 'dense': (1, 1), 'hybrid': (5, 5), 'sie': (9, 9), 'sie+triage': (3, 2)}
+sqlglot-9392 {'bm25': (None, None), 'dense': (1, 1), 'hybrid': (None, None), 'sie': (2, 2), 'sie+triage': (1, 1)}
+sqlglot-9385 {'bm25': (1, 1), 'dense': (1, 1), 'hybrid': (2, 2), 'sie': (1, 1), 'sie+triage': (1, 1)}
+sqlglot-9380 {'bm25': (None, None), 'dense': (1, 1), 'hybrid': (None, 6), 'sie': (2, 2), 'sie+triage': (2, 2)}
+sqlglot-9353 {'bm25': (1, 1), 'dense': (1, 1), 'hybrid': (1, 1), 'sie': (1, 1), 'sie+triage': (1, 1)}
+sqlglot-9336 {'bm25': (1, 1), 'dense': (1, 1), 'hybrid': (2, 2), 'sie': (2, 2), 'sie+triage': (None, None)}
+sqlglot-9338 {'bm25': (None, 8), 'dense': (None, 6), 'hybrid': (None, 1), 'sie': (None, 7), 'sie+triage': (None, None)}
+sqlglot-9329 {'bm25': (None, 9), 'dense': (1, 1), 'hybrid': (None, 1), 'sie': (1, 1), 'sie+triage': (3, 2)}
+sqlglot-9311 {'bm25': (1, 1), 'dense': (2, 2), 'hybrid': (4, 4), 'sie': (1, 1), 'sie+triage': (1, 1)}
+sqlglot-9303 {'bm25': (3, 3), 'dense': (1, 1), 'hybrid': (4, 4), 'sie': (1, 1), 'sie+triage': (1, 1)}
+sqlglot-9302 {'bm25': (None, 4), 'dense': (None, 1), 'hybrid': (None, 4), 'sie': (1, 1), 'sie+triage': (1, 1)}
+sqlglot-9305 {'bm25': (1, 1), 'dense': (1, 1), 'hybrid': (4, 3), 'sie': (4, 4), 'sie+triage': (1, 1)}
+sqlglot-9304 {'bm25': (None, None), 'dense': (2, 1), 'hybrid': (None, 7), 'sie': (10, 1), 'sie+triage': (None, 1)}
+sqlglot-9300 {'bm25': (None, None), 'dense': (2, 2), 'hybrid': (1, 1), 'sie': (1, 1), 'sie+triage': (1, 1)}
+sqlglot-9271 {'bm25': (9, 9), 'dense': (1, 1), 'hybrid': (5, 5), 'sie': (1, 1), 'sie+triage': (1, 1)}
+sqlglot-9269 {'bm25': (3, 3), 'dense': (None, 5), 'hybrid': (2, 2), 'sie': (3, 1), 'sie+triage': (None, None)}
+sqlglot-9260 {'bm25': (2, 2), 'dense': (None, None), 'hybrid': (None, None), 'sie': (5, 5), 'sie+triage': (1, 1)}
+sqlglot-9246 {'bm25': (1, 1), 'dense': (1, 1), 'hybrid': (3, 3), 'sie': (None, None), 'sie+triage': (2, 2)}
+sqlglot-9248 {'bm25': (1, 1), 'dense': (4, 4), 'hybrid': (3, 1), 'sie': (2, 1), 'sie+triage': (None, 1)}
+sqlglot-9235 {'bm25': (3, 1), 'dense': (8, 1), 'hybrid': (4, 3), 'sie': (1, 1), 'sie+triage': (1, 1)}
+sqlglot-9206 {'bm25': (1, 1), 'dense': (1, 1), 'hybrid': (2, 2), 'sie': (1, 1), 'sie+triage': (2, 2)}
+sqlglot-9179 {'bm25': (1, 1), 'dense': (2, 2), 'hybrid': (2, 2), 'sie': (None, None), 'sie+triage': (None, None)}
+sqlglot-9148 {'bm25': (1, 1), 'dense': (1, 1), 'hybrid': (7, 1), 'sie': (1, 1), 'sie+triage': (1, 1)}
+sqlglot-9150 {'bm25': (None, 3), 'dense': (None, 3), 'hybrid': (None, 1), 'sie': (None, 1), 'sie+triage': (10, 1)}
+sqlglot-9167 {'bm25': (None, 1), 'dense': (None, 3), 'hybrid': (None, 3), 'sie': (None, 1), 'sie+triage': (None, 1)}
+sqlglot-9146 {'bm25': (4, 4), 'dense': (1, 1), 'hybrid': (2, 2), 'sie': (6, 6), 'sie+triage': (None, 1)}
+sqlglot-9113 {'bm25': (None, None), 'dense': (1, 1), 'hybrid': (None, None), 'sie': (1, 1), 'sie+triage': (2, 2)}
+sqlglot-9102 {'bm25': (None, None), 'dense': (3, 3), 'hybrid': (1, 1), 'sie': (4, 4), 'sie+triage': (4, 4)}
+sqlglot-9101 {'bm25': (None, 4), 'dense': (1, 1), 'hybrid': (None, 2), 'sie': (1, 1), 'sie+triage': (1, 1)}
+sqlglot-9061 {'bm25': (9, 9), 'dense': (4, 1), 'hybrid': (5, 5), 'sie': (3, 3), 'sie+triage': (2, 2)}
+sqlglot-9017 {'bm25': (None, None), 'dense': (1, 1), 'hybrid': (3, 3), 'sie': (1, 1), 'sie+triage': (1, 1)}
+sqlglot-9008 {'bm25': (None, 1), 'dense': (5, 1), 'hybrid': (6, 2), 'sie': (5, 1), 'sie+triage': (3, 1)}
+sqlglot-9014 {'bm25': (None, None), 'dense': (4, 3), 'hybrid': (5, 1), 'sie': (6, 5), 'sie+triage': (None, None)}
+sqlglot-8997 {'bm25': (1, 1), 'dense': (1, 1), 'hybrid': (2, 2), 'sie': (1, 1), 'sie+triage': (1, 1)}
+sqlglot-8988 {'bm25': (2, 2), 'dense': (1, 1), 'hybrid': (2, 1), 'sie': (1, 1), 'sie+triage': (1, 1)}
+sqlglot-8968 {'bm25': (None, 3), 'dense': (5, 5), 'hybrid': (None, 2), 'sie': (7, 7), 'sie+triage': (10, 10)}
+sqlglot-8955 {'bm25': (1, 1), 'dense': (None, 1), 'hybrid': (6, 2), 'sie': (1, 1), 'sie+triage': (1, 1)}
+sqlglot-8928 {'bm25': (2, 2), 'dense': (3, 3), 'hybrid': (3, 3), 'sie': (1, 1), 'sie+triage': (1, 1)}
+sqlglot-8942 {'bm25': (None, None), 'dense': (2, 2), 'hybrid': (3, 3), 'sie': (1, 1), 'sie+triage': (4, 4)}
+sqlglot-8944 {'bm25': (2, 2), 'dense': (1, 1), 'hybrid': (3, 3), 'sie': (1, 1), 'sie+triage': (1, 1)}
+sqlglot-8903 {'bm25': (3, 3), 'dense': (1, 1), 'hybrid': (2, 2), 'sie': (1, 1), 'sie+triage': (3, 3)}
+sqlglot-8906 {'bm25': (1, 1), 'dense': (1, 1), 'hybrid': (1, 1), 'sie': (1, 1), 'sie+triage': (1, 1)}
+sqlglot-8889 {'bm25': (None, 3), 'dense': (1, 1), 'hybrid': (5, 1), 'sie': (None, None), 'sie+triage': (None, None)}
+sqlglot-8867 {'bm25': (1, 1), 'dense': (1, 1), 'hybrid': (2, 2), 'sie': (1, 1), 'sie+triage': (1, 1)}
+sqlglot-8858 {'bm25': (None, 10), 'dense': (5, 1), 'hybrid': (7, 1), 'sie': (None, None), 'sie+triage': (None, None)}
+sqlglot-8854 {'bm25': (None, None), 'dense': (None, None), 'hybrid': (None, None), 'sie': (None, None), 'sie+triage': (None, None)}
+sqlglot-8848 {'bm25': (1, 1), 'dense': (1, 1), 'hybrid': (4, 1), 'sie': (1, 1), 'sie+triage': (1, 1)}
+sqlglot-8841 {'bm25': (None, None), 'dense': (None, None), 'hybrid': (None, None), 'sie': (None, None), 'sie+triage': (1, 1)}
+sqlglot-8826 {'bm25': (1, 1), 'dense': (1, 1), 'hybrid': (8, 8), 'sie': (1, 1), 'sie+triage': (1, 1)}
+sqlglot-8828 {'bm25': (None, None), 'dense': (6, 6), 'hybrid': (None, None), 'sie': (8, 8), 'sie+triage': (10, 10)}
+{
+ "bm25": {
+  "cases": 58,
+  "fn_hit@1": 0.31,
+  "fn_hit@5": 0.5,
+  "fn_hit@10": 0.534,
+  "file_hit@1": 0.397,
+  "file_hit@5": 0.655
+ },
+ "dense": {
+  "cases": 58,
+  "fn_hit@1": 0.534,
+  "fn_hit@5": 0.793,
+  "fn_hit@10": 0.845,
+  "file_hit@1": 0.69,
+  "file_hit@5": 0.914
+ },
+ "hybrid": {
+  "cases": 58,
+  "fn_hit@1": 0.086,
+  "fn_hit@5": 0.603,
+  "fn_hit@10": 0.724,
+  "file_hit@1": 0.31,
+  "file_hit@5": 0.828
+ },
+ "sie": {
+  "cases": 58,
+  "fn_hit@1": 0.5,
+  "fn_hit@5": 0.741,
+  "fn_hit@10": 0.845,
+  "file_hit@1": 0.603,
+  "file_hit@5": 0.81
+ },
+ "sie+triage": {
+  "cases": 58,
+  "fn_hit@1": 0.483,
+  "fn_hit@5": 0.724,
+  "fn_hit@10": 0.776,
+  "file_hit@1": 0.603,
+  "file_hit@5": 0.81
+ }
+}

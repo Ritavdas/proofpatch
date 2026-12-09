@@ -1,0 +1,15 @@
+diff --git a/sqlglot/generators/duckdb.py b/sqlglot/generators/duckdb.py
+index 7f2992bb2..df971d5dc 100644
+--- a/sqlglot/generators/duckdb.py
++++ b/sqlglot/generators/duckdb.py
+@@ -3407,7 +3407,9 @@ class DuckDBGenerator(generator.Generator):
+                 func.set("expression", func.this)
+                 func.set("this", order_col.this)
+ 
+-        this = self.sql(expression, "this").rstrip(")")
++        this = self.sql(expression, "this")
++        if this.endswith(")"):
++            this = this[:-1]
+ 
+         return f"{this}{expression_sql})"
+ 

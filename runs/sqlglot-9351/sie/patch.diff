@@ -1,0 +1,35 @@
+diff --git a/sqlglot/generators/doris.py b/sqlglot/generators/doris.py
+index 0fecce01d..19ad381aa 100644
+--- a/sqlglot/generators/doris.py
++++ b/sqlglot/generators/doris.py
+@@ -13,6 +13,20 @@ from sqlglot.dialects.dialect import (
+ from sqlglot.generators.mysql import MySQLGenerator
+ 
+ 
++def _ordered_sql(self: DorisGenerator, expression: exp.Ordered) -> str:
++    sql = MySQLGenerator.ordered_sql(self, expression)
++    if expression.this.is_int:
++        # Positional ORDER BY (e.g. ORDER BY 1) doesn't support NULLS FIRST/LAST in Doris
++        for suffix in (" NULLS FIRST", " NULLS LAST"):
++            if sql.endswith(suffix):
++                self.unsupported(
++                    f"'{suffix.strip()}' translation not supported with positional ordering"
++                )
++                sql = sql[: -len(suffix)]
++                break
++    return sql
++
++
+ def _lag_lead_sql(self, expression: exp.Lag | exp.Lead) -> str:
+     return self.func(
+         "LAG" if isinstance(expression, exp.Lag) else "LEAD",
+@@ -35,6 +49,9 @@ class DorisGenerator(MySQLGenerator):
+     WITH_PROPERTIES_PREFIX = "PROPERTIES"
+     RENAME_TABLE_WITH_DB = False
+     UPDATE_STATEMENT_SUPPORTS_FROM = True
++    NULL_ORDERING_SUPPORTED: bool | None = True
++
++    ordered_sql = _ordered_sql
+ 
+     TYPE_MAPPING = {
+         **MySQLGenerator.TYPE_MAPPING,

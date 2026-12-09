@@ -1,0 +1,1953 @@
+{
+ "summary": {
+  "bm25": {
+   "cases": 58,
+   "fn_hit@1": 0.31,
+   "fn_hit@5": 0.5,
+   "fn_hit@10": 0.534,
+   "file_hit@1": 0.397,
+   "file_hit@5": 0.655
+  },
+  "dense": {
+   "cases": 58,
+   "fn_hit@1": 0.534,
+   "fn_hit@5": 0.793,
+   "fn_hit@10": 0.845,
+   "file_hit@1": 0.69,
+   "file_hit@5": 0.914
+  },
+  "hybrid": {
+   "cases": 58,
+   "fn_hit@1": 0.086,
+   "fn_hit@5": 0.603,
+   "fn_hit@10": 0.724,
+   "file_hit@1": 0.31,
+   "file_hit@5": 0.828
+  },
+  "sie": {
+   "cases": 58,
+   "fn_hit@1": 0.5,
+   "fn_hit@5": 0.741,
+   "fn_hit@10": 0.845,
+   "file_hit@1": 0.603,
+   "file_hit@5": 0.81
+  },
+  "sie+triage": {
+   "cases": 58,
+   "fn_hit@1": 0.483,
+   "fn_hit@5": 0.724,
+   "fn_hit@10": 0.776,
+   "file_hit@1": 0.603,
+   "file_hit@5": 0.81
+  }
+ },
+ "rows": [
+  {
+   "case": "sqlglot-9502",
+   "gold_file": "sqlglot/lineage.py",
+   "gold": [
+    "to_node"
+   ],
+   "bm25": {
+    "fn_rank": 3,
+    "file_rank": 1,
+    "s": 0.27
+   },
+   "dense": {
+    "fn_rank": 4,
+    "file_rank": 1,
+    "s": 0.26
+   },
+   "hybrid": {
+    "fn_rank": 3,
+    "file_rank": 1,
+    "s": 0.72
+   },
+   "sie": {
+    "fn_rank": 3,
+    "file_rank": 2,
+    "s": 12.25
+   },
+   "sie+triage": {
+    "fn_rank": 4,
+    "file_rank": 1,
+    "s": 12.37
+   }
+  },
+  {
+   "case": "sqlglot-9486",
+   "gold_file": "sqlglot/dialects/duckdb.py",
+   "gold": [
+    "DuckDB.to_json_path"
+   ],
+   "bm25": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 0.03
+   },
+   "dense": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 0.13
+   },
+   "hybrid": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 0.28
+   },
+   "sie": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 7.22
+   },
+   "sie+triage": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 7.09
+   }
+  },
+  {
+   "case": "sqlglot-9490",
+   "gold_file": "sqlglot/expressions/core.py",
+   "gold": [
+    "Literal.number"
+   ],
+   "bm25": {
+    "fn_rank": null,
+    "file_rank": 7,
+    "s": 0.03
+   },
+   "dense": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 0.11
+   },
+   "hybrid": {
+    "fn_rank": 2,
+    "file_rank": 2,
+    "s": 0.24
+   },
+   "sie": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 6.46
+   },
+   "sie+triage": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 6.93
+   }
+  },
+  {
+   "case": "sqlglot-9480",
+   "gold_file": "sqlglot/optimizer/simplify.py",
+   "gold": [
+    "Simplifier._simplify_binary"
+   ],
+   "bm25": {
+    "fn_rank": null,
+    "file_rank": null,
+    "s": 0.03
+   },
+   "dense": {
+    "fn_rank": 8,
+    "file_rank": 1,
+    "s": 0.12
+   },
+   "hybrid": {
+    "fn_rank": null,
+    "file_rank": 5,
+    "s": 0.31
+   },
+   "sie": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 8.02
+   },
+   "sie+triage": {
+    "fn_rank": null,
+    "file_rank": null,
+    "s": 8.03
+   }
+  },
+  {
+   "case": "sqlglot-9437",
+   "gold_file": "sqlglot/generators/duckdb.py",
+   "gold": [
+    "DuckDBGenerator.TRANSFORMS",
+    "DuckDBGenerator.currentdatetime_sql",
+    "DuckDBGenerator.timestamp_sql",
+    "_normalize_timezone_offset"
+   ],
+   "bm25": {
+    "fn_rank": null,
+    "file_rank": 2,
+    "s": 0.03
+   },
+   "dense": {
+    "fn_rank": 3,
+    "file_rank": 2,
+    "s": 0.11
+   },
+   "hybrid": {
+    "fn_rank": 8,
+    "file_rank": 1,
+    "s": 0.26
+   },
+   "sie": {
+    "fn_rank": 4,
+    "file_rank": 4,
+    "s": 7.27
+   },
+   "sie+triage": {
+    "fn_rank": 4,
+    "file_rank": 4,
+    "s": 7.5
+   }
+  },
+  {
+   "case": "sqlglot-9438",
+   "gold_file": "sqlglot/generators/duckdb.py",
+   "gold": [
+    "DuckDBGenerator.currentdatetime_sql"
+   ],
+   "bm25": {
+    "fn_rank": null,
+    "file_rank": 1,
+    "s": 0.02
+   },
+   "dense": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 0.1
+   },
+   "hybrid": {
+    "fn_rank": 5,
+    "file_rank": 1,
+    "s": 0.23
+   },
+   "sie": {
+    "fn_rank": 5,
+    "file_rank": 5,
+    "s": 6.34
+   },
+   "sie+triage": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 6.84
+   }
+  },
+  {
+   "case": "sqlglot-9458",
+   "gold_file": "sqlglot/parsers/clickhouse.py",
+   "gold": [
+    "ClickHouseParser.FUNCTIONS",
+    "DATE_DIFF_UNIT_MAPPING",
+    "_build_date_diff"
+   ],
+   "bm25": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 0.03
+   },
+   "dense": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 0.1
+   },
+   "hybrid": {
+    "fn_rank": 7,
+    "file_rank": 7,
+    "s": 0.3
+   },
+   "sie": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 6.83
+   },
+   "sie+triage": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 7.41
+   }
+  },
+  {
+   "case": "sqlglot-9441",
+   "gold_file": "sqlglot/generators/postgres.py",
+   "gold": [
+    "DATE_DIFF_BOUNDARY_UNITS",
+    "_date_diff_sql"
+   ],
+   "bm25": {
+    "fn_rank": 2,
+    "file_rank": 2,
+    "s": 0.03
+   },
+   "dense": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 0.12
+   },
+   "hybrid": {
+    "fn_rank": 2,
+    "file_rank": 2,
+    "s": 0.26
+   },
+   "sie": {
+    "fn_rank": 5,
+    "file_rank": 5,
+    "s": 6.99
+   },
+   "sie+triage": {
+    "fn_rank": 4,
+    "file_rank": 4,
+    "s": 7.31
+   }
+  },
+  {
+   "case": "sqlglot-9391",
+   "gold_file": "sqlglot/generators/sqlite.py",
+   "gold": [
+    "SQLiteGenerator.TRANSFORMS",
+    "SQLiteGenerator._coerce_date_comparison",
+    "SQLiteGenerator._date_delta_sql",
+    "SQLiteGenerator._date_modifiers",
+    "SQLiteGenerator.add_sql",
+    "SQLiteGenerator.between_sql",
+    "SQLiteGenerator.sub_sql",
+    "_comparison_sql",
+    "_date_delta_operands",
+    "_uncast_timestamp"
+   ],
+   "bm25": {
+    "fn_rank": null,
+    "file_rank": null,
+    "s": 0.04
+   },
+   "dense": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 0.11
+   },
+   "hybrid": {
+    "fn_rank": 5,
+    "file_rank": 5,
+    "s": 0.23
+   },
+   "sie": {
+    "fn_rank": 9,
+    "file_rank": 9,
+    "s": 11.71
+   },
+   "sie+triage": {
+    "fn_rank": 3,
+    "file_rank": 2,
+    "s": 8.88
+   }
+  },
+  {
+   "case": "sqlglot-9392",
+   "gold_file": "sqlglot/generators/doris.py",
+   "gold": [
+    "DorisGenerator.filter_sql"
+   ],
+   "bm25": {
+    "fn_rank": null,
+    "file_rank": null,
+    "s": 0.03
+   },
+   "dense": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 0.12
+   },
+   "hybrid": {
+    "fn_rank": null,
+    "file_rank": null,
+    "s": 0.28
+   },
+   "sie": {
+    "fn_rank": 2,
+    "file_rank": 2,
+    "s": 6.89
+   },
+   "sie+triage": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 6.62
+   }
+  },
+  {
+   "case": "sqlglot-9385",
+   "gold_file": "sqlglot/generators/sqlite.py",
+   "gold": [
+    "DATE_PART_FORMATS",
+    "SQLiteGenerator.extract_sql"
+   ],
+   "bm25": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 0.02
+   },
+   "dense": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 0.12
+   },
+   "hybrid": {
+    "fn_rank": 2,
+    "file_rank": 2,
+    "s": 0.28
+   },
+   "sie": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 7.61
+   },
+   "sie+triage": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 8.07
+   }
+  },
+  {
+   "case": "sqlglot-9380",
+   "gold_file": "sqlglot/parsers/clickhouse.py",
+   "gold": [
+    "ClickHouseParser._parse_definer"
+   ],
+   "bm25": {
+    "fn_rank": null,
+    "file_rank": null,
+    "s": 0.02
+   },
+   "dense": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 0.11
+   },
+   "hybrid": {
+    "fn_rank": null,
+    "file_rank": 6,
+    "s": 0.26
+   },
+   "sie": {
+    "fn_rank": 2,
+    "file_rank": 2,
+    "s": 6.52
+   },
+   "sie+triage": {
+    "fn_rank": 2,
+    "file_rank": 2,
+    "s": 6.98
+   }
+  },
+  {
+   "case": "sqlglot-9353",
+   "gold_file": "sqlglot/parsers/doris.py",
+   "gold": [
+    "DorisParser.FUNCTIONS"
+   ],
+   "bm25": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 0.02
+   },
+   "dense": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 0.09
+   },
+   "hybrid": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 0.58
+   },
+   "sie": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 4.89
+   },
+   "sie+triage": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 5.81
+   }
+  },
+  {
+   "case": "sqlglot-9336",
+   "gold_file": "sqlglot/parser.py",
+   "gold": [
+    "Parser._parse_alter_session",
+    "Parser._parse_set_item_assignment"
+   ],
+   "bm25": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 0.02
+   },
+   "dense": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 0.1
+   },
+   "hybrid": {
+    "fn_rank": 2,
+    "file_rank": 2,
+    "s": 0.23
+   },
+   "sie": {
+    "fn_rank": 2,
+    "file_rank": 2,
+    "s": 5.71
+   },
+   "sie+triage": {
+    "fn_rank": null,
+    "file_rank": null,
+    "s": 5.73
+   }
+  },
+  {
+   "case": "sqlglot-9338",
+   "gold_file": "sqlglot/expressions/core.py",
+   "gold": [
+    "Expression.is_"
+   ],
+   "bm25": {
+    "fn_rank": null,
+    "file_rank": 8,
+    "s": 0.04
+   },
+   "dense": {
+    "fn_rank": null,
+    "file_rank": 6,
+    "s": 0.12
+   },
+   "hybrid": {
+    "fn_rank": null,
+    "file_rank": 1,
+    "s": 0.27
+   },
+   "sie": {
+    "fn_rank": null,
+    "file_rank": 7,
+    "s": 7.43
+   },
+   "sie+triage": {
+    "fn_rank": null,
+    "file_rank": null,
+    "s": 7.44
+   }
+  },
+  {
+   "case": "sqlglot-9329",
+   "gold_file": "sqlglot/expressions/core.py",
+   "gold": [
+    "Expression._binop"
+   ],
+   "bm25": {
+    "fn_rank": null,
+    "file_rank": 9,
+    "s": 0.02
+   },
+   "dense": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 0.08
+   },
+   "hybrid": {
+    "fn_rank": null,
+    "file_rank": 1,
+    "s": 0.19
+   },
+   "sie": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 4.6
+   },
+   "sie+triage": {
+    "fn_rank": 3,
+    "file_rank": 2,
+    "s": 5.45
+   }
+  },
+  {
+   "case": "sqlglot-9311",
+   "gold_file": "sqlglot/generators/snowflake.py",
+   "gold": [
+    "_qualify_unnested_columns"
+   ],
+   "bm25": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 0.03
+   },
+   "dense": {
+    "fn_rank": 2,
+    "file_rank": 2,
+    "s": 0.14
+   },
+   "hybrid": {
+    "fn_rank": 4,
+    "file_rank": 4,
+    "s": 0.29
+   },
+   "sie": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 9.37
+   },
+   "sie+triage": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 9.28
+   }
+  },
+  {
+   "case": "sqlglot-9303",
+   "gold_file": "sqlglot/generators/sqlite.py",
+   "gold": [
+    "SQLiteGenerator._date_delta_sql"
+   ],
+   "bm25": {
+    "fn_rank": 3,
+    "file_rank": 3,
+    "s": 0.02
+   },
+   "dense": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 0.07
+   },
+   "hybrid": {
+    "fn_rank": 4,
+    "file_rank": 4,
+    "s": 0.19
+   },
+   "sie": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 6.03
+   },
+   "sie+triage": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 5.88
+   }
+  },
+  {
+   "case": "sqlglot-9302",
+   "gold_file": "sqlglot/generators/sqlite.py",
+   "gold": [
+    "SQLiteGenerator._date_delta_sql"
+   ],
+   "bm25": {
+    "fn_rank": null,
+    "file_rank": 4,
+    "s": 0.02
+   },
+   "dense": {
+    "fn_rank": null,
+    "file_rank": 1,
+    "s": 0.1
+   },
+   "hybrid": {
+    "fn_rank": null,
+    "file_rank": 4,
+    "s": 0.24
+   },
+   "sie": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 6.98
+   },
+   "sie+triage": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 7.33
+   }
+  },
+  {
+   "case": "sqlglot-9305",
+   "gold_file": "sqlglot/generators/duckdb.py",
+   "gold": [
+    "DuckDBGenerator.withingroup_sql"
+   ],
+   "bm25": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 0.02
+   },
+   "dense": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 0.08
+   },
+   "hybrid": {
+    "fn_rank": 4,
+    "file_rank": 3,
+    "s": 0.22
+   },
+   "sie": {
+    "fn_rank": 4,
+    "file_rank": 4,
+    "s": 5.45
+   },
+   "sie+triage": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 6.36
+   }
+  },
+  {
+   "case": "sqlglot-9304",
+   "gold_file": "sqlglot/generators/sqlite.py",
+   "gold": [
+    "DATETIME_TYPES",
+    "SQLiteGenerator._date_delta_sql",
+    "SQLiteGenerator.cast_sql"
+   ],
+   "bm25": {
+    "fn_rank": null,
+    "file_rank": null,
+    "s": 0.02
+   },
+   "dense": {
+    "fn_rank": 2,
+    "file_rank": 1,
+    "s": 0.07
+   },
+   "hybrid": {
+    "fn_rank": null,
+    "file_rank": 7,
+    "s": 0.18
+   },
+   "sie": {
+    "fn_rank": 10,
+    "file_rank": 1,
+    "s": 5.47
+   },
+   "sie+triage": {
+    "fn_rank": null,
+    "file_rank": 1,
+    "s": 5.62
+   }
+  },
+  {
+   "case": "sqlglot-9300",
+   "gold_file": "sqlglot/parser.py",
+   "gold": [
+    "Parser._parse_limit"
+   ],
+   "bm25": {
+    "fn_rank": null,
+    "file_rank": null,
+    "s": 0.02
+   },
+   "dense": {
+    "fn_rank": 2,
+    "file_rank": 2,
+    "s": 0.12
+   },
+   "hybrid": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 0.34
+   },
+   "sie": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 9.03
+   },
+   "sie+triage": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 9.62
+   }
+  },
+  {
+   "case": "sqlglot-9271",
+   "gold_file": "sqlglot/generators/sqlite.py",
+   "gold": [
+    "SQLiteGenerator.datediff_sql"
+   ],
+   "bm25": {
+    "fn_rank": 9,
+    "file_rank": 9,
+    "s": 0.02
+   },
+   "dense": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 0.12
+   },
+   "hybrid": {
+    "fn_rank": 5,
+    "file_rank": 5,
+    "s": 0.39
+   },
+   "sie": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 8.2
+   },
+   "sie+triage": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 8.21
+   }
+  },
+  {
+   "case": "sqlglot-9269",
+   "gold_file": "sqlglot/generator.py",
+   "gold": [
+    "Generator.set_operations"
+   ],
+   "bm25": {
+    "fn_rank": 3,
+    "file_rank": 3,
+    "s": 0.03
+   },
+   "dense": {
+    "fn_rank": null,
+    "file_rank": 5,
+    "s": 0.1
+   },
+   "hybrid": {
+    "fn_rank": 2,
+    "file_rank": 2,
+    "s": 0.29
+   },
+   "sie": {
+    "fn_rank": 3,
+    "file_rank": 1,
+    "s": 6.74
+   },
+   "sie+triage": {
+    "fn_rank": null,
+    "file_rank": null,
+    "s": 8.07
+   }
+  },
+  {
+   "case": "sqlglot-9260",
+   "gold_file": "sqlglot/dialects/postgres.py",
+   "gold": [
+    "Postgres.Tokenizer.KEYWORDS"
+   ],
+   "bm25": {
+    "fn_rank": 2,
+    "file_rank": 2,
+    "s": 0.02
+   },
+   "dense": {
+    "fn_rank": null,
+    "file_rank": null,
+    "s": 0.11
+   },
+   "hybrid": {
+    "fn_rank": null,
+    "file_rank": null,
+    "s": 0.28
+   },
+   "sie": {
+    "fn_rank": 5,
+    "file_rank": 5,
+    "s": 7.45
+   },
+   "sie+triage": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 6.84
+   }
+  },
+  {
+   "case": "sqlglot-9246",
+   "gold_file": "sqlglot/generators/postgres.py",
+   "gold": [
+    "PostgresGenerator.TRANSFORMS",
+    "PostgresGenerator.jsonobjectagg_sql"
+   ],
+   "bm25": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 0.01
+   },
+   "dense": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 0.11
+   },
+   "hybrid": {
+    "fn_rank": 3,
+    "file_rank": 3,
+    "s": 0.25
+   },
+   "sie": {
+    "fn_rank": null,
+    "file_rank": null,
+    "s": 6.53
+   },
+   "sie+triage": {
+    "fn_rank": 2,
+    "file_rank": 2,
+    "s": 6.73
+   }
+  },
+  {
+   "case": "sqlglot-9248",
+   "gold_file": "sqlglot/parser.py",
+   "gold": [
+    "Parser.UNARY_PARSERS"
+   ],
+   "bm25": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 0.02
+   },
+   "dense": {
+    "fn_rank": 4,
+    "file_rank": 4,
+    "s": 0.1
+   },
+   "hybrid": {
+    "fn_rank": 3,
+    "file_rank": 1,
+    "s": 0.26
+   },
+   "sie": {
+    "fn_rank": 2,
+    "file_rank": 1,
+    "s": 5.73
+   },
+   "sie+triage": {
+    "fn_rank": null,
+    "file_rank": 1,
+    "s": 6.66
+   }
+  },
+  {
+   "case": "sqlglot-9235",
+   "gold_file": "sqlglot/generators/sqlite.py",
+   "gold": [
+    "SQLiteGenerator._date_delta_sql",
+    "SQLiteGenerator._negate_date_modifier",
+    "SQLiteGenerator.add_sql",
+    "SQLiteGenerator.dateadd_sql",
+    "SQLiteGenerator.datesub_sql",
+    "SQLiteGenerator.sub_sql"
+   ],
+   "bm25": {
+    "fn_rank": 3,
+    "file_rank": 1,
+    "s": 0.01
+   },
+   "dense": {
+    "fn_rank": 8,
+    "file_rank": 1,
+    "s": 0.07
+   },
+   "hybrid": {
+    "fn_rank": 4,
+    "file_rank": 3,
+    "s": 0.18
+   },
+   "sie": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 5.99
+   },
+   "sie+triage": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 5.25
+   }
+  },
+  {
+   "case": "sqlglot-9206",
+   "gold_file": "sqlglot/parsers/sqlite.py",
+   "gold": [
+    "SQLiteParser._parse_limit"
+   ],
+   "bm25": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 0.02
+   },
+   "dense": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 0.09
+   },
+   "hybrid": {
+    "fn_rank": 2,
+    "file_rank": 2,
+    "s": 0.29
+   },
+   "sie": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 6.34
+   },
+   "sie+triage": {
+    "fn_rank": 2,
+    "file_rank": 2,
+    "s": 7.78
+   }
+  },
+  {
+   "case": "sqlglot-9179",
+   "gold_file": "sqlglot/generator.py",
+   "gold": [
+    "Generator.div_sql"
+   ],
+   "bm25": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 0.02
+   },
+   "dense": {
+    "fn_rank": 2,
+    "file_rank": 2,
+    "s": 0.09
+   },
+   "hybrid": {
+    "fn_rank": 2,
+    "file_rank": 2,
+    "s": 0.34
+   },
+   "sie": {
+    "fn_rank": null,
+    "file_rank": null,
+    "s": 6.06
+   },
+   "sie+triage": {
+    "fn_rank": null,
+    "file_rank": null,
+    "s": 6.14
+   }
+  },
+  {
+   "case": "sqlglot-9148",
+   "gold_file": "sqlglot/optimizer/unnest_subqueries.py",
+   "gold": [
+    "_other_operand",
+    "decorrelate",
+    "unnest",
+    "unnest_subqueries"
+   ],
+   "bm25": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 0.04
+   },
+   "dense": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 0.14
+   },
+   "hybrid": {
+    "fn_rank": 7,
+    "file_rank": 1,
+    "s": 0.51
+   },
+   "sie": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 10.07
+   },
+   "sie+triage": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 8.96
+   }
+  },
+  {
+   "case": "sqlglot-9150",
+   "gold_file": "sqlglot/generators/sqlite.py",
+   "gold": [
+    "SQLiteGenerator.dateadd_sql"
+   ],
+   "bm25": {
+    "fn_rank": null,
+    "file_rank": 3,
+    "s": 0.02
+   },
+   "dense": {
+    "fn_rank": null,
+    "file_rank": 3,
+    "s": 0.06
+   },
+   "hybrid": {
+    "fn_rank": null,
+    "file_rank": 1,
+    "s": 0.17
+   },
+   "sie": {
+    "fn_rank": null,
+    "file_rank": 1,
+    "s": 4.83
+   },
+   "sie+triage": {
+    "fn_rank": 10,
+    "file_rank": 1,
+    "s": 4.68
+   }
+  },
+  {
+   "case": "sqlglot-9167",
+   "gold_file": "sqlglot/generators/sqlite.py",
+   "gold": [
+    "SQLiteGenerator.dateadd_sql"
+   ],
+   "bm25": {
+    "fn_rank": null,
+    "file_rank": 1,
+    "s": 0.02
+   },
+   "dense": {
+    "fn_rank": null,
+    "file_rank": 3,
+    "s": 0.06
+   },
+   "hybrid": {
+    "fn_rank": null,
+    "file_rank": 3,
+    "s": 0.14
+   },
+   "sie": {
+    "fn_rank": null,
+    "file_rank": 1,
+    "s": 4.87
+   },
+   "sie+triage": {
+    "fn_rank": null,
+    "file_rank": 1,
+    "s": 4.83
+   }
+  },
+  {
+   "case": "sqlglot-9146",
+   "gold_file": "sqlglot/generators/sqlite.py",
+   "gold": [
+    "SQLiteGenerator.groupconcat_sql"
+   ],
+   "bm25": {
+    "fn_rank": 4,
+    "file_rank": 4,
+    "s": 0.02
+   },
+   "dense": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 0.1
+   },
+   "hybrid": {
+    "fn_rank": 2,
+    "file_rank": 2,
+    "s": 0.25
+   },
+   "sie": {
+    "fn_rank": 6,
+    "file_rank": 6,
+    "s": 6.28
+   },
+   "sie+triage": {
+    "fn_rank": null,
+    "file_rank": 1,
+    "s": 6.44
+   }
+  },
+  {
+   "case": "sqlglot-9113",
+   "gold_file": "sqlglot/generators/sqlite.py",
+   "gold": [
+    "SQLiteGenerator.cast_sql"
+   ],
+   "bm25": {
+    "fn_rank": null,
+    "file_rank": null,
+    "s": 0.03
+   },
+   "dense": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 0.14
+   },
+   "hybrid": {
+    "fn_rank": null,
+    "file_rank": null,
+    "s": 0.33
+   },
+   "sie": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 7.53
+   },
+   "sie+triage": {
+    "fn_rank": 2,
+    "file_rank": 2,
+    "s": 7.91
+   }
+  },
+  {
+   "case": "sqlglot-9102",
+   "gold_file": "sqlglot/transforms.py",
+   "gold": [
+    "ensure_bools"
+   ],
+   "bm25": {
+    "fn_rank": null,
+    "file_rank": null,
+    "s": 0.02
+   },
+   "dense": {
+    "fn_rank": 3,
+    "file_rank": 3,
+    "s": 0.11
+   },
+   "hybrid": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 0.28
+   },
+   "sie": {
+    "fn_rank": 4,
+    "file_rank": 4,
+    "s": 6.37
+   },
+   "sie+triage": {
+    "fn_rank": 4,
+    "file_rank": 4,
+    "s": 6.83
+   }
+  },
+  {
+   "case": "sqlglot-9101",
+   "gold_file": "sqlglot/parsers/clickhouse.py",
+   "gold": [
+    "ClickHouseParser.FUNCTION_PARSERS",
+    "ClickHouseParser._parse_xor"
+   ],
+   "bm25": {
+    "fn_rank": null,
+    "file_rank": 4,
+    "s": 0.02
+   },
+   "dense": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 0.08
+   },
+   "hybrid": {
+    "fn_rank": null,
+    "file_rank": 2,
+    "s": 0.19
+   },
+   "sie": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 5.17
+   },
+   "sie+triage": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 5.29
+   }
+  },
+  {
+   "case": "sqlglot-9061",
+   "gold_file": "sqlglot/generators/oracle.py",
+   "gold": [
+    "OracleGenerator.TRANSFORMS"
+   ],
+   "bm25": {
+    "fn_rank": 9,
+    "file_rank": 9,
+    "s": 0.02
+   },
+   "dense": {
+    "fn_rank": 4,
+    "file_rank": 1,
+    "s": 0.12
+   },
+   "hybrid": {
+    "fn_rank": 5,
+    "file_rank": 5,
+    "s": 0.28
+   },
+   "sie": {
+    "fn_rank": 3,
+    "file_rank": 3,
+    "s": 7.86
+   },
+   "sie+triage": {
+    "fn_rank": 2,
+    "file_rank": 2,
+    "s": 8.56
+   }
+  },
+  {
+   "case": "sqlglot-9017",
+   "gold_file": "sqlglot/parsers/postgres.py",
+   "gold": [
+    "_build_generate_series"
+   ],
+   "bm25": {
+    "fn_rank": null,
+    "file_rank": null,
+    "s": 0.02
+   },
+   "dense": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 0.11
+   },
+   "hybrid": {
+    "fn_rank": 3,
+    "file_rank": 3,
+    "s": 0.27
+   },
+   "sie": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 7.45
+   },
+   "sie+triage": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 7.59
+   }
+  },
+  {
+   "case": "sqlglot-9008",
+   "gold_file": "sqlglot/parsers/postgres.py",
+   "gold": [
+    "PostgresParser._parse_function_parameter"
+   ],
+   "bm25": {
+    "fn_rank": null,
+    "file_rank": 1,
+    "s": 0.01
+   },
+   "dense": {
+    "fn_rank": 5,
+    "file_rank": 1,
+    "s": 0.07
+   },
+   "hybrid": {
+    "fn_rank": 6,
+    "file_rank": 2,
+    "s": 0.22
+   },
+   "sie": {
+    "fn_rank": 5,
+    "file_rank": 1,
+    "s": 5.27
+   },
+   "sie+triage": {
+    "fn_rank": 3,
+    "file_rank": 1,
+    "s": 5.11
+   }
+  },
+  {
+   "case": "sqlglot-9014",
+   "gold_file": "sqlglot/parser.py",
+   "gold": [
+    "Parser._parse_interval"
+   ],
+   "bm25": {
+    "fn_rank": null,
+    "file_rank": null,
+    "s": 0.02
+   },
+   "dense": {
+    "fn_rank": 4,
+    "file_rank": 3,
+    "s": 0.13
+   },
+   "hybrid": {
+    "fn_rank": 5,
+    "file_rank": 1,
+    "s": 0.31
+   },
+   "sie": {
+    "fn_rank": 6,
+    "file_rank": 5,
+    "s": 7.82
+   },
+   "sie+triage": {
+    "fn_rank": null,
+    "file_rank": null,
+    "s": 8.01
+   }
+  },
+  {
+   "case": "sqlglot-8997",
+   "gold_file": "sqlglot/schema.py",
+   "gold": [
+    "AbstractMappingSchema._find",
+    "AbstractMappingSchema.find",
+    "MappingSchema.__init__",
+    "MappingSchema._find",
+    "MappingSchema._normalize_table_parts",
+    "MappingSchema.add_table",
+    "MappingSchema.column_names",
+    "MappingSchema.get_column_type",
+    "MappingSchema.has_column"
+   ],
+   "bm25": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 0.02
+   },
+   "dense": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 0.11
+   },
+   "hybrid": {
+    "fn_rank": 2,
+    "file_rank": 2,
+    "s": 0.26
+   },
+   "sie": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 7.66
+   },
+   "sie+triage": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 7.8
+   }
+  },
+  {
+   "case": "sqlglot-8988",
+   "gold_file": "sqlglot/optimizer/simplify.py",
+   "gold": [
+    "Simplifier._simplify_comparison"
+   ],
+   "bm25": {
+    "fn_rank": 2,
+    "file_rank": 2,
+    "s": 0.02
+   },
+   "dense": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 0.12
+   },
+   "hybrid": {
+    "fn_rank": 2,
+    "file_rank": 1,
+    "s": 0.35
+   },
+   "sie": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 7.34
+   },
+   "sie+triage": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 84.02
+   }
+  },
+  {
+   "case": "sqlglot-8968",
+   "gold_file": "sqlglot/generators/postgres.py",
+   "gold": [
+    "PostgresGenerator.TRANSFORMS"
+   ],
+   "bm25": {
+    "fn_rank": null,
+    "file_rank": 3,
+    "s": 0.18
+   },
+   "dense": {
+    "fn_rank": 5,
+    "file_rank": 5,
+    "s": 0.38
+   },
+   "hybrid": {
+    "fn_rank": null,
+    "file_rank": 2,
+    "s": 2.2
+   },
+   "sie": {
+    "fn_rank": 7,
+    "file_rank": 7,
+    "s": 18.39
+   },
+   "sie+triage": {
+    "fn_rank": 10,
+    "file_rank": 10,
+    "s": 9.59
+   }
+  },
+  {
+   "case": "sqlglot-8955",
+   "gold_file": "sqlglot/generators/duckdb.py",
+   "gold": [
+    "_build_capitalization_sql"
+   ],
+   "bm25": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 0.02
+   },
+   "dense": {
+    "fn_rank": null,
+    "file_rank": 1,
+    "s": 0.08
+   },
+   "hybrid": {
+    "fn_rank": 6,
+    "file_rank": 2,
+    "s": 0.19
+   },
+   "sie": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 4.3
+   },
+   "sie+triage": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 4.97
+   }
+  },
+  {
+   "case": "sqlglot-8928",
+   "gold_file": "sqlglot/generators/postgres.py",
+   "gold": [
+    "PostgresGenerator.star_sql"
+   ],
+   "bm25": {
+    "fn_rank": 2,
+    "file_rank": 2,
+    "s": 0.02
+   },
+   "dense": {
+    "fn_rank": 3,
+    "file_rank": 3,
+    "s": 0.13
+   },
+   "hybrid": {
+    "fn_rank": 3,
+    "file_rank": 3,
+    "s": 0.41
+   },
+   "sie": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 7.46
+   },
+   "sie+triage": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 7.65
+   }
+  },
+  {
+   "case": "sqlglot-8942",
+   "gold_file": "sqlglot/generators/clickhouse.py",
+   "gold": [
+    "ClickHouseGenerator.values_sql"
+   ],
+   "bm25": {
+    "fn_rank": null,
+    "file_rank": null,
+    "s": 0.03
+   },
+   "dense": {
+    "fn_rank": 2,
+    "file_rank": 2,
+    "s": 0.14
+   },
+   "hybrid": {
+    "fn_rank": 3,
+    "file_rank": 3,
+    "s": 0.26
+   },
+   "sie": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 8.0
+   },
+   "sie+triage": {
+    "fn_rank": 4,
+    "file_rank": 4,
+    "s": 7.88
+   }
+  },
+  {
+   "case": "sqlglot-8944",
+   "gold_file": "sqlglot/parsers/presto.py",
+   "gold": [
+    "PrestoParser.FUNCTIONS",
+    "_build_date_trunc"
+   ],
+   "bm25": {
+    "fn_rank": 2,
+    "file_rank": 2,
+    "s": 0.02
+   },
+   "dense": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 0.12
+   },
+   "hybrid": {
+    "fn_rank": 3,
+    "file_rank": 3,
+    "s": 0.89
+   },
+   "sie": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 6.5
+   },
+   "sie+triage": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 7.27
+   }
+  },
+  {
+   "case": "sqlglot-8903",
+   "gold_file": "sqlglot/generators/databricks.py",
+   "gold": [
+    "DatabricksGenerator.datatype_sql"
+   ],
+   "bm25": {
+    "fn_rank": 3,
+    "file_rank": 3,
+    "s": 0.02
+   },
+   "dense": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 0.12
+   },
+   "hybrid": {
+    "fn_rank": 2,
+    "file_rank": 2,
+    "s": 0.3
+   },
+   "sie": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 6.89
+   },
+   "sie+triage": {
+    "fn_rank": 3,
+    "file_rank": 3,
+    "s": 7.02
+   }
+  },
+  {
+   "case": "sqlglot-8906",
+   "gold_file": "sqlglot/optimizer/pushdown_predicates.py",
+   "gold": [
+    "pushdown_dnf"
+   ],
+   "bm25": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 0.02
+   },
+   "dense": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 0.12
+   },
+   "hybrid": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 0.31
+   },
+   "sie": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 8.05
+   },
+   "sie+triage": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 8.37
+   }
+  },
+  {
+   "case": "sqlglot-8889",
+   "gold_file": "sqlglot/tokenizer_core.py",
+   "gold": [
+    "TokenizerCore._scan_number"
+   ],
+   "bm25": {
+    "fn_rank": null,
+    "file_rank": 3,
+    "s": 0.03
+   },
+   "dense": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 0.14
+   },
+   "hybrid": {
+    "fn_rank": 5,
+    "file_rank": 1,
+    "s": 0.35
+   },
+   "sie": {
+    "fn_rank": null,
+    "file_rank": null,
+    "s": 8.12
+   },
+   "sie+triage": {
+    "fn_rank": null,
+    "file_rank": null,
+    "s": 7.97
+   }
+  },
+  {
+   "case": "sqlglot-8867",
+   "gold_file": "sqlglot/jsonpath.py",
+   "gold": [
+    "parse"
+   ],
+   "bm25": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 0.02
+   },
+   "dense": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 0.11
+   },
+   "hybrid": {
+    "fn_rank": 2,
+    "file_rank": 2,
+    "s": 0.24
+   },
+   "sie": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 7.42
+   },
+   "sie+triage": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 7.11
+   }
+  },
+  {
+   "case": "sqlglot-8858",
+   "gold_file": "sqlglot/optimizer/eliminate_joins.py",
+   "gold": [
+    "_is_joined_on_all_unique_outputs"
+   ],
+   "bm25": {
+    "fn_rank": null,
+    "file_rank": 10,
+    "s": 0.02
+   },
+   "dense": {
+    "fn_rank": 5,
+    "file_rank": 1,
+    "s": 0.12
+   },
+   "hybrid": {
+    "fn_rank": 7,
+    "file_rank": 1,
+    "s": 0.27
+   },
+   "sie": {
+    "fn_rank": null,
+    "file_rank": null,
+    "s": 9.1
+   },
+   "sie+triage": {
+    "fn_rank": null,
+    "file_rank": null,
+    "s": 9.32
+   }
+  },
+  {
+   "case": "sqlglot-8854",
+   "gold_file": "sqlglot/parsers/sqlite.py",
+   "gold": [
+    "SQLiteParser.FUNCTIONS",
+    "_build_date"
+   ],
+   "bm25": {
+    "fn_rank": null,
+    "file_rank": null,
+    "s": 0.02
+   },
+   "dense": {
+    "fn_rank": null,
+    "file_rank": null,
+    "s": 0.11
+   },
+   "hybrid": {
+    "fn_rank": null,
+    "file_rank": null,
+    "s": 0.26
+   },
+   "sie": {
+    "fn_rank": null,
+    "file_rank": null,
+    "s": 7.47
+   },
+   "sie+triage": {
+    "fn_rank": null,
+    "file_rank": null,
+    "s": 8.39
+   }
+  },
+  {
+   "case": "sqlglot-8848",
+   "gold_file": "sqlglot/generators/duckdb.py",
+   "gold": [
+    "_apply_base64_alphabet_replacements",
+    "_base64_decode_sql"
+   ],
+   "bm25": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 0.03
+   },
+   "dense": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 0.12
+   },
+   "hybrid": {
+    "fn_rank": 4,
+    "file_rank": 1,
+    "s": 0.3
+   },
+   "sie": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 8.07
+   },
+   "sie+triage": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 7.9
+   }
+  },
+  {
+   "case": "sqlglot-8841",
+   "gold_file": "sqlglot/generators/sqlite.py",
+   "gold": [
+    "SQLiteGenerator.TRANSFORMS",
+    "SQLiteGenerator.offset_limit_modifiers",
+    "SQLiteGenerator.subquery_sql"
+   ],
+   "bm25": {
+    "fn_rank": null,
+    "file_rank": null,
+    "s": 0.01
+   },
+   "dense": {
+    "fn_rank": null,
+    "file_rank": null,
+    "s": 0.07
+   },
+   "hybrid": {
+    "fn_rank": null,
+    "file_rank": null,
+    "s": 0.14
+   },
+   "sie": {
+    "fn_rank": null,
+    "file_rank": null,
+    "s": 5.23
+   },
+   "sie+triage": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 5.62
+   }
+  },
+  {
+   "case": "sqlglot-8826",
+   "gold_file": "sqlglot/generators/tsql.py",
+   "gold": [
+    "qualify_derived_table_outputs"
+   ],
+   "bm25": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 0.02
+   },
+   "dense": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 0.12
+   },
+   "hybrid": {
+    "fn_rank": 8,
+    "file_rank": 8,
+    "s": 0.27
+   },
+   "sie": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 7.81
+   },
+   "sie+triage": {
+    "fn_rank": 1,
+    "file_rank": 1,
+    "s": 8.75
+   }
+  },
+  {
+   "case": "sqlglot-8828",
+   "gold_file": "sqlglot/parsers/spark.py",
+   "gold": [
+    "SparkParser.FUNCTIONS",
+    "SparkParser.FUNCTION_PARSERS"
+   ],
+   "bm25": {
+    "fn_rank": null,
+    "file_rank": null,
+    "s": 0.03
+   },
+   "dense": {
+    "fn_rank": 6,
+    "file_rank": 6,
+    "s": 0.13
+   },
+   "hybrid": {
+    "fn_rank": null,
+    "file_rank": null,
+    "s": 0.3
+   },
+   "sie": {
+    "fn_rank": 8,
+    "file_rank": 8,
+    "s": 7.81
+   },
+   "sie+triage": {
+    "fn_rank": 10,
+    "file_rank": 10,
+    "s": 8.46
+   }
+  }
+ ],
+ "index_commit": "HEAD of work/sqlglot",
+ "sie_calls": {
+  "extract.entities": 58,
+  "extract.classify": 58,
+  "encode.dense": 232,
+  "encode.sparse": 174,
+  "score.rerank": 116
+ }
+}

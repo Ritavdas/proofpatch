@@ -1,0 +1,43 @@
+{
+ "case": "sqlglot-9305",
+ "issue": 9305,
+ "mode": "sie",
+ "status": "fixed",
+ "summary": "Fixed DuckDBGenerator.withingroup_sql to strip only a single trailing ')' from the 'this' SQL instead of using rstrip(')') which stripped all trailing parens, corrupting CAST expressions used as percentile fractions.",
+ "oracle_passed": true,
+ "oracle": {
+  "passed": true,
+  "modules": {
+   "tests/dialects/test_duckdb.py": {
+    "passed": true,
+    "ran": 77,
+    "required": 77,
+    "broken": []
+   }
+  }
+ },
+ "repro_output": "SELECT QUANTILE_CONT(x, CAST(0.9 AS DOUBLE) ORDER BY x ASC) AS p FROM t\nUnable to set __version__, run `pip install -e .` or `python setup.py develop` first.",
+ "committed_branch": null,
+ "blocked": [],
+ "steps": 6,
+ "llm_calls": 6,
+ "llm_prompt_chars": 62820,
+ "llm_output_tokens": 1667,
+ "llm_seconds": 84.2,
+ "sie_calls": {
+  "extract.entities": 4,
+  "extract.classify": 19,
+  "encode.dense": 17,
+  "encode.sparse": 11,
+  "score.rerank": 4
+ },
+ "sie_seconds": {
+  "extract.entities": 2.953,
+  "extract.classify": 5.574,
+  "encode.dense": 203.138,
+  "encode.sparse": 48.873,
+  "score.rerank": 52.183
+ },
+ "wall_seconds": 287.9,
+ "patch_lines": 15
+}

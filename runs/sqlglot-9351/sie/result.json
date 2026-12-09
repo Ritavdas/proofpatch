@@ -1,0 +1,45 @@
+{
+ "case": "sqlglot-9351",
+ "issue": 9351,
+ "mode": "sie",
+ "status": "gave_up",
+ "summary": "step limit reached",
+ "oracle_passed": false,
+ "oracle": {
+  "passed": false,
+  "modules": {
+   "tests/dialects/test_doris.py": {
+    "passed": false,
+    "ran": 14,
+    "required": 15,
+    "broken": [
+     "tests.dialects.test_doris.TestDoris.test_doris"
+    ]
+   }
+  }
+ },
+ "repro_output": "no repro",
+ "committed_branch": null,
+ "blocked": [],
+ "steps": 25,
+ "llm_calls": 24,
+ "llm_prompt_chars": 650950,
+ "llm_output_tokens": 25359,
+ "llm_seconds": 553.1,
+ "sie_calls": {
+  "extract.entities": 3,
+  "extract.classify": 15,
+  "encode.dense": 8,
+  "encode.sparse": 6,
+  "score.rerank": 3
+ },
+ "sie_seconds": {
+  "extract.entities": 1.576,
+  "extract.classify": 4.968,
+  "encode.dense": 39.998,
+  "encode.sparse": 22.655,
+  "score.rerank": 44.01
+ },
+ "wall_seconds": 637.1,
+ "patch_lines": 35
+}
