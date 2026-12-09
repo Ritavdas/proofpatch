@@ -9,7 +9,7 @@ Superlinked has permission to republish this project as an example.
 
 Track 2: Agentic Engineering. Licence: MIT.
 
-**Demo video (3:39, live run, no cuts):** [demo/proofpatch-demo.mp4](demo/proofpatch-demo.mp4)
+**Demo video (3:40, live run, no cuts):** https://youtu.be/AqIkD1cxNXo (also in the repo: [demo/proofpatch-demo.mp4](demo/proofpatch-demo.mp4))
 
 ## What it does
 
