@@ -60,7 +60,7 @@ Each case is checked three ways, in order:
 2. The agent runs the relevant existing test module, which must pass before it may say "fixed".
 3. The oracle ([workspace.py](proofpatch/workspace.py) `oracle()`): upstream's real test changes from the fix commit are checked out on top of the agent's patch and run. Pass means every test that passes with upstream's fix also passes with the agent's fix.
 
-3 of 5 claimed fixed, and all 3 claims held up against tests the agent never saw. It never said "fixed" when the hidden tests disagreed. Patches, full logs and results per case are in [runs/](runs/). In the recorded run the model first called `finish` with no arguments; the agent refused it and asked for status, summary and repro instead of treating it as done.
+3 of 5 claimed fixed, and all 3 claims held up against tests the agent never saw. It never said "fixed" when the hidden tests disagreed. Patches, full logs and results per case are in [runs/](runs/). In one live rehearsal the model called `finish` with no arguments; the agent refused it and asked for status, summary and repro instead of treating it as done.
 
 ### A number: code search with and without SIE
 
