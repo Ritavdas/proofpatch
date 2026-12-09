@@ -3,7 +3,7 @@
 ## End to end: real GitHub issues, proof = upstream's own hidden tests
 | Issue | Bug | Agent said | Hidden upstream tests | Steps | Wall time |
 |---|---|---|---|---|---|
-| #9490 | `Literal.number` truncates negative Decimals | fixed | PASS (80/80, test_expressions) | 8 | 136 s |
+| #9490 | `Literal.number` truncates negative Decimals | fixed (approved, committed to local branch) | PASS (80/80, test_expressions) | 10 | 187 s |
 | #9305 | DuckDB `WITHIN GROUP` + CAST: unbalanced parens | fixed | PASS (77/77, test_duckdb) | 6 | 288 s |
 | #9113 | SQLite `CAST(x AS JSON)` evaluated as numeric | fixed | PASS (29/29, test_sqlite) | 6 | 191 s |
 | #9380 | ClickHouse `DEFINER = default` TypeError | gave up (step limit) | PASS (43/43) | 25 | 504 s |

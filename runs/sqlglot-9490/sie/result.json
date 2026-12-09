@@ -3,7 +3,7 @@
  "issue": 9490,
  "mode": "sie",
  "status": "fixed",
- "summary": "Fixed Literal.number truncating negative Decimal values to 28 digits of precision. The bug was caused by calling Python's built-in abs() on a Decimal, which uses the default decimal Context (28-digit precision) and rounds the result. Changed the code to use Decimal.copy_abs() when the value is a Decimal (which is unaffected by context precision), falling back to abs() for plain ints.",
+ "summary": "Fixed Literal.number truncating negative Decimals to 28 digits of precision. The bug was in sqlglot/expressions/core.py's Literal.number method, which called abs(to_py) on the parsed value before negating it. For Decimal values, Python's abs() uses the default decimal context (28 digits precision), silently rounding/truncating high-precision decimals. Fixed by using Decimal.copy_abs() instead when the value is a Decimal, which is unaffected by context precision, while still using abs() for plain ints.",
  "oracle_passed": true,
  "oracle": {
   "passed": true,
@@ -16,14 +16,14 @@
    }
   }
  },
- "repro_output": "1.123456789012345678901234567890 => 1.123456789012345678901234567890\n-1.123456789012345678901234567890 => -1.123456789012345678901234567890\nUnable to set __version__, run `pip install -e .` or `python setup.py develop` first.",
- "committed_branch": null,
+ "repro_output": "-1.123456789012345678901234567890\nUnable to set __version__, run `pip install -e .` or `python setup.py develop` first.",
+ "committed_branch": "proofpatch/sqlglot-9490",
  "blocked": [],
- "steps": 8,
- "llm_calls": 8,
- "llm_prompt_chars": 109133,
- "llm_output_tokens": 1562,
- "llm_seconds": 110.4,
+ "steps": 10,
+ "llm_calls": 10,
+ "llm_prompt_chars": 137176,
+ "llm_output_tokens": 1811,
+ "llm_seconds": 151.0,
  "sie_calls": {
   "extract.entities": 1,
   "extract.classify": 4,
@@ -32,12 +32,12 @@
   "score.rerank": 1
  },
  "sie_seconds": {
-  "extract.entities": 0.515,
-  "extract.classify": 1.442,
-  "encode.dense": 0.445,
-  "encode.sparse": 0.101,
-  "score.rerank": 17.349
+  "extract.entities": 1.125,
+  "extract.classify": 1.144,
+  "encode.dense": 0.305,
+  "encode.sparse": 0.212,
+  "score.rerank": 19.67
  },
- "wall_seconds": 135.7,
+ "wall_seconds": 187.2,
  "patch_lines": 14
 }

@@ -9,6 +9,8 @@ Superlinked has permission to republish this project as an example.
 
 Track 2: Agentic Engineering. Licence: MIT.
 
+**Demo video (3:39, live run, no cuts):** [demo/proofpatch-demo.mp4](demo/proofpatch-demo.mp4)
+
 ## What it does
 
 ```
@@ -47,7 +49,7 @@ All measured. Summary in [results/SUMMARY.md](results/SUMMARY.md).
 
 | Issue | Bug | Agent said | Hidden upstream tests |
 |---|---|---|---|
-| [#9490](https://github.com/tobymao/sqlglot/issues/9490) | `Literal.number` silently truncates negative Decimals to 28 digits | fixed (8 steps, 136 s) | PASS, 80/80 in `tests/test_expressions.py` |
+| [#9490](https://github.com/tobymao/sqlglot/issues/9490) | `Literal.number` silently truncates negative Decimals to 28 digits | fixed (10 steps, 187 s, recorded live in the demo video) | PASS, 80/80 in `tests/test_expressions.py` |
 | [#9305](https://github.com/tobymao/sqlglot/issues/9305) | DuckDB `WITHIN GROUP` percentile with a CAST fraction gives unbalanced parentheses | fixed (6 steps, 288 s) | PASS, 77/77 in `tests/dialects/test_duckdb.py` |
 | [#9113](https://github.com/tobymao/sqlglot/issues/9113) | SQLite `CAST(x AS JSON)` emitted verbatim, which SQLite treats as a numeric cast | fixed (6 steps, 191 s) | PASS, 29/29 in `tests/dialects/test_sqlite.py` |
 | [#9380](https://github.com/tobymao/sqlglot/issues/9380) | ClickHouse `DEFINER = default` TypeError | gave up at the step limit | its partial patch happened to pass |
@@ -58,7 +60,7 @@ Each case is checked three ways, in order:
 2. The agent runs the relevant existing test module, which must pass before it may say "fixed".
 3. The oracle ([workspace.py](proofpatch/workspace.py) `oracle()`): upstream's real test changes from the fix commit are checked out on top of the agent's patch and run. Pass means every test that passes with upstream's fix also passes with the agent's fix.
 
-3 of 5 claimed fixed, and all 3 claims held up against tests the agent never saw. It never said "fixed" when the hidden tests disagreed. Patches, full logs and results per case are in [runs/](runs/).
+3 of 5 claimed fixed, and all 3 claims held up against tests the agent never saw. It never said "fixed" when the hidden tests disagreed. Patches, full logs and results per case are in [runs/](runs/). In the recorded run the model first called `finish` with no arguments; the agent refused it and asked for status, summary and repro instead of treating it as done.
 
 ### A number: code search with and without SIE
 
